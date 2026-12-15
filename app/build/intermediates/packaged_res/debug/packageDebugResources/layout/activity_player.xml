@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <View
+        android:id="@+id/eye_cover"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#3AFFBF00"
+        android:visibility="gone" />
+
+    <!-- 顶部滚动公告条（后台公告管理下发，显示/间隔循环） -->
+    <TextView
+        android:id="@+id/tv_announcement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#B3000000"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:singleLine="true"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <!-- 右上角续费二维码（到期提醒/公告时按后台配置显示，图片由后台下发） -->
+    <ImageView
+        android:id="@+id/iv_announce_qr"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="44dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_qr_white"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <ProgressBar
+        android:id="@+id/pb_buffer"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="60dp"
+        android:textColor="#00D2FF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:shadowColor="#AA000000"
+        android:shadowRadius="6"
+        android:visibility="gone" />
+
+    <!-- 右下角网速（原版 0.76MB 独立显示） -->
+    <TextView
+        android:id="@+id/tv_speed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="8dp"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <!-- 左上角台标水印（扩展菜单-台标设置开启时显示当前台名） -->
+    <TextView
+        android:id="@+id/tv_logo_mark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="18dp"
+        android:textColor="#80FFFFFF"
+        android:textSize="20sp"
+        android:shadowColor="#66000000"
+        android:shadowRadius="4"
+        android:visibility="gone" />
+
+    <!-- 底部居中信息条（原版结构：台标 + 台名/节目 + 右侧列） -->
+    <LinearLayout
+        android:id="@+id/panel_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginLeft="60dp"
+        android:layout_marginRight="60dp"
+        android:layout_marginBottom="30dp"
+        android:background="@drawable/bg_info_bar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="18dp"
+        android:paddingRight="18dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:id="@+id/tv_logo"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_logo_badge"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_channel_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:textColor="#CCFFFFFF"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tv_channel_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:textColor="#FFFFFF"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                android:background="#55FFFFFF" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="正在播放："
+                    android:textColor="#EEEEEE"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tv_now_program"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:singleLine="true"
+                    android:textColor="#F2F2F2"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="下一节目："
+                    android:textColor="#EEEEEE"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tv_next_program"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:singleLine="true"
+                    android:textColor="#F2F2F2"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_play_line"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:textColor="#00D2FF"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tv_ts_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_num_badge"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:text="可时移"
+                android:textColor="#00D2FF"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextClock
+                android:id="@+id/tv_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:format12Hour="HH:mm EE"
+                android:format24Hour="HH:mm EE"
+                android:textColor="#EEEEEE"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 左侧频道面板（原版双列：分类 + 频道） -->
+    <LinearLayout
+        android:id="@+id/panel_channels"
+        android:layout_width="360dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#D9181E28"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_category"
+            android:layout_width="130dp"
+            android:layout_height="match_parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_channel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- 频道面板右缘竖排：回看 ≫ 预约（紧贴左侧频道面板的右边缘） -->
+    <LinearLayout
+        android:id="@+id/panel_strip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|center_vertical"
+        android:layout_marginStart="360dp"
+        android:background="#AA10151F"
+        android:orientation="vertical"
+        android:paddingLeft="6dp"
+        android:paddingRight="6dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_strip_catchup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_item"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="回\n看"
+            android:textColor="#DDDDDD"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="≫"
+            android:textColor="#00D2FF"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tv_strip_appt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_item"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="预\n约"
+            android:textColor="#DDDDDD"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- 底部时移时间轴（电视家同款：刻度=当日已过秒数，progress=当前时间；左右键调整，停 1 秒按 playseek 跳转，拉到头=回到直播） -->
+    <LinearLayout
+        android:id="@+id/panel_timeshift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="56dp"
+        android:background="@drawable/shape_seek_preview"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingLeft="22dp"
+        android:paddingRight="22dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_ts_target"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#00D2FF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_ts_live"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:textColor="#CCFFFFFF"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seek_ts"
+            android:layout_width="520dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clickable="false"
+            android:focusable="false"
+            android:progressTint="#00D2FF"
+            android:thumbTint="#00D2FF" />
+    </LinearLayout>
+
+    <!-- 左上角台标（扩展菜单"台标设置"，空则隐藏） -->
+    <TextView
+        android:id="@+id/tv_station_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="14dp"
+        android:textColor="#CCFFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:shadowColor="#AA000000"
+        android:shadowRadius="6"
+        android:visibility="gone" />
+
+    <!-- 右上角时钟（原版 09:05:34 带秒） -->
+    <TextView
+        android:id="@+id/tv_clock_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="14dp"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- 左侧 EPG：日期列 + 节目单 -->
+    <LinearLayout
+        android:id="@+id/panel_epg"
+        android:layout_width="360dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#D9181E28"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/ll_dates"
+            android:layout_width="90dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_epg"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- 中央主菜单（原版 11 项） -->
+    <LinearLayout
+        android:id="@+id/panel_menu"
+        android:layout_width="160dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:background="#E6181E28"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/menu_line"
+            style="@style/DiypMenuItem"
+            android:text="线路选择" />
+
+        <TextView
+            android:id="@+id/menu_aspect"
+            style="@style/DiypMenuItem"
+            android:text="画面比例" />
+
+        <TextView
+            android:id="@+id/menu_decode"
+            style="@style/DiypMenuItem"
+            android:text="解码方式" />
+
+        <TextView
+            android:id="@+id/menu_timeout"
+            style="@style/DiypMenuItem"
+            android:text="超时换源" />
+
+        <TextView
+            android:id="@+id/menu_manage"
+            style="@style/DiypMenuItem"
+            android:text="频道管理" />
+
+        <TextView
+            android:id="@+id/menu_api"
+            style="@style/DiypMenuItem"
+            android:text="接口设置" />
+
+        <TextView
+            android:id="@+id/menu_line_cfg"
+            style="@style/DiypMenuItem"
+            android:text="线路设置" />
+
+        <TextView
+            android:id="@+id/menu_display"
+            style="@style/DiypMenuItem"
+            android:text="显示设置" />
+
+        <TextView
+            android:id="@+id/menu_pref"
+            style="@style/DiypMenuItem"
+            android:text="偏好设置" />
+
+        <TextView
+            android:id="@+id/menu_break"
+            style="@style/DiypMenuItem"
+            android:text="断流控制" />
+
+        <TextView
+            android:id="@+id/menu_ext"
+            style="@style/DiypMenuItem"
+            android:text="扩展菜单" />
+    </LinearLayout>
+
+    <!-- 主菜单左侧次级竖排列表（线路/比例/解码/超时换源，原版样式） -->
+    <LinearLayout
+        android:id="@+id/panel_sub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginRight="160dp"
+        android:background="#E6181E28"
+        android:orientation="vertical"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_toast"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="60dp"
+        android:background="#00000000"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:textColor="#00D2FF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:shadowColor="#AA000000"
+        android:shadowRadius="6"
+        android:visibility="gone" />
+</FrameLayout>

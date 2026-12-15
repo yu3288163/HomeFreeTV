@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_item_epg.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\item_epg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_dialog_update.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\dialog_update.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_dialog_exit.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\dialog_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_menu_item_bg.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\menu_item_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_oval.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_oval.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\color_color_diyp_text.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\color\\color_diyp_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "com.hometv.app-debug-29:/xml_file_paths.xml.flat",
+        "source": "com.hometv.app-main-31:/xml/file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_dialog_downloading.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\dialog_downloading.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_info_bar.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_info_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_shape_seek_preview.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\shape_seek_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_dialog_source.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\dialog_source.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_activity_player.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\layout_item_channel.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\layout\\item_channel.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_logo_badge.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_logo_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_num_badge.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_num_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_item.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_dialog_card.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_dialog_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\mipmap_ic_launcher.png.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\mipmap\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-debug-29:\\drawable_bg_qr_white.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.13\\com.hometv.app-main-31:\\drawable\\bg_qr_white.xml"
+    }
+]

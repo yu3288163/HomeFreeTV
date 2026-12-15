@@ -1,0 +1,49 @@
+ EPG 时保留用户设置）
+        applyBackendEpg(base)
+
+        // 3. 套餐备用源列表（仅记录后台下发的启用源，不与本地源合并轮询）
+        loadSources(base)
+
+        // 4. 频道分组 → SourceData（后台已按套餐严格过滤）
+        val (data, err) = loadChannels(base)
+        if (data != null && data.channelCount > 0) return ConnectResult(true, null, data)
+        if (data != null) {
+            // 后台可达且授权成功，但套餐未配置频道分类：保持空面板，不回退本地/自定义源
+            return ConnectResult(false, "套餐未配置频道分类", null, emptyByPolicy = true)
+        }
+        // get_channels 网络失败/格式异常：视为后台不可用，由调用方回退本地源
+        return ConnectResult(false, err ?: "后台未返回任何频道", null)
+    }
+
+    /** 设置（后台地址/授权码）变更后清除已验证状态，下次连接重新 verify */
+    fun resetAuth() {
+        verifiedAuthCode = ""
+    }
+
+    /**
+     * 默认地址 10.0.2.2 仅 Android 模拟器可达，真机电视盒子不通。
+     * 真机上自动发现局域网后台：先快探网关/网段.1，失败则并发扫描本网段
+     * x.x.x.1~254 的 9090 端口；找到即持久化，之后不再扫描。
+     * 用户在设置里填过地址则完全不干预。
+     */
+    private fun resolveBackendUrl(): String {
+        val base = settings.backendUrl.trim()
+        if (!base.contains("10.0.2.2")) return base
+        // 1) 快探：网关 + 网段.1
+        for (host in lanCandidates()) {
+            val candidate = "http://$host:9090/api.php"
+            if (probeBackend(candidate)) {
+                settings.backendUrl = candidate
+                return candidate
+            }
+        }
+        // 2) 全网段并发扫描（60 并发，单机 1s 超时，总上限约 12s）
+        scanLanForBackend()?.let {
+            settings.backendUrl = it
+            return it
+        }
+        return base
+    }
+
+    /** 探测某地址是否为本后台（verify_auth 带 API Key 返回 code=200） */
+   

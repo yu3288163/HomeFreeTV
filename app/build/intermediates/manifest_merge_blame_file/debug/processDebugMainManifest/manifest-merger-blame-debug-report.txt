@@ -1,0 +1,232 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hometv.app"
+4    android:versionCode="21"
+5    android:versionName="5.2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:4:5-67
+11-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:5:5-79
+12-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:6:5-76
+13-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:6:22-73
+14    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+14-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:7:5-81
+14-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:7:22-78
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:8:5-68
+15-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:8:22-65
+16    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+16-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:9:5-77
+16-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:9:22-74
+17    <uses-permission
+17-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:10:5-107
+18        android:name="android.permission.READ_EXTERNAL_STORAGE"
+18-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:10:22-77
+19        android:maxSdkVersion="32" />
+19-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:10:78-104
+20    <uses-permission
+20-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:11:5-108
+21        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+21-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:11:22-78
+22        android:maxSdkVersion="28" />
+22-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:11:79-105
+23    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+23-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:12:5-79
+23-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:12:22-76
+24    <uses-permission
+24-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:13:5-110
+25        android:name="android.permission.REQUEST_INSTALL_PACKAGES"
+25-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:13:22-80
+26        android:maxSdkVersion="34" />
+26-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:13:81-107
+27
+28    <permission
+28-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+29        android:name="com.hometv.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+29-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+30        android:protectionLevel="signature" />
+30-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+31
+32    <uses-permission android:name="com.hometv.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+32-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+32-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+33
+34    <application
+34-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:15:5-68:19
+35        android:name="com.hometv.app.App"
+35-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:16:9-28
+36        android:allowBackup="true"
+36-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:17:9-35
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\7318d084c15b01acedc9b1fbbc8969e1\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+40        android:icon="@mipmap/ic_launcher"
+40-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:18:9-43
+41        android:label="@string/app_name"
+41-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:19:9-41
+42        android:networkSecurityConfig="@xml/network_security_config"
+42-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:20:9-69
+43        android:supportsRtl="true"
+43-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:21:9-35
+44        android:theme="@style/Theme.HomeTV"
+44-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:22:9-44
+45        android:usesCleartextTraffic="true" >
+45-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:23:9-44
+46        <activity
+46-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:25:9-35:20
+47            android:name="com.hometv.app.ui.PlayerActivity"
+47-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:26:13-46
+48            android:exported="true"
+48-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:27:13-36
+49            android:launchMode="singleTask"
+49-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:28:13-44
+50            android:screenOrientation="sensorLandscape"
+50-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:29:13-56
+51            android:supportsPictureInPicture="true" >
+51-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:30:13-52
+52            <intent-filter>
+52-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:31:13-34:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:32:17-69
+53-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:32:25-66
+54
+55                <category android:name="android.intent.category.LAUNCHER" />
+55-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:33:17-77
+55-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:33:27-74
+56            </intent-filter>
+57        </activity>
+58        <activity
+58-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:37:9-39:59
+59            android:name="com.hometv.app.ui.SettingsActivity"
+59-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:38:13-48
+60            android:screenOrientation="sensorLandscape" />
+60-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:39:13-56
+61
+62        <receiver
+62-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:41:9-52:20
+63            android:name="com.hometv.app.receiver.BootReceiver"
+63-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:42:13-50
+64            android:enabled="true"
+64-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:43:13-35
+65            android:exported="true" >
+65-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:44:13-36
+66            <intent-filter android:priority="500" >
+66-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:45:13-48:29
+66-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:45:28-50
+67                <action android:name="android.intent.action.BOOT_COMPLETED" />
+67-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:46:17-79
+67-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:46:25-76
+68                <action android:name="android.intent.action.REBOOT" />
+68-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:47:17-71
+68-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:47:25-68
+69            </intent-filter>
+70            <intent-filter>
+70-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:49:13-51:29
+71                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+71-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:50:17-84
+71-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:50:25-81
+72            </intent-filter>
+73        </receiver>
+74        <receiver
+74-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:54:9-57:40
+75            android:name="com.hometv.app.receiver.AppointmentReceiver"
+75-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:55:13-57
+76            android:enabled="true"
+76-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:56:13-35
+77            android:exported="false" />
+77-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:57:13-37
+78
+79        <provider
+79-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:59:9-67:20
+80            android:name="androidx.core.content.FileProvider"
+80-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:60:13-62
+81            android:authorities="com.hometv.app.fileprovider"
+81-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:61:13-62
+82            android:exported="false"
+82-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:62:13-37
+83            android:grantUriPermissions="true" >
+83-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:63:13-47
+84            <meta-data
+84-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:64:13-66:54
+85                android:name="android.support.FILE_PROVIDER_PATHS"
+85-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:65:17-67
+86                android:resource="@xml/file_paths" />
+86-->F:\Android\xm\HomeFreeTV\app\src\main\AndroidManifest.xml:66:17-51
+87        </provider>
+88        <provider
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+90            android:authorities="com.hometv.app.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\8.13\transforms\a329f03de10d66f434aa9ad0eff8bf52\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\8.13\transforms\c28da9db283cf51bad2f08fe624bb603\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\8.13\transforms\c28da9db283cf51bad2f08fe624bb603\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\8.13\transforms\c28da9db283cf51bad2f08fe624bb603\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\8.13\transforms\b26a9a816aba0772c13e197f47e5f1b3\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122    </application>
+123
+124</manifest>

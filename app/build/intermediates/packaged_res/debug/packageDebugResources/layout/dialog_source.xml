@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fadeScrollbars="false"
+    android:scrollbarStyle="insideOverlay">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="节目地址（网络，DIYP txt / M3U）"
+            android:textColor="#ACABA7"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_channel_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:hint="http://"
+            android:inputType="textUri"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="节目二线（可留空，线路设置里切换整份清单）"
+            android:textColor="#ACABA7"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_channel_url2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:hint="http://"
+            android:inputType="textUri"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="节目三线（可留空）"
+            android:textColor="#ACABA7"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_channel_url3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:hint="http://"
+            android:inputType="textUri"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="自定义源（可留空，本地路径或网络地址）"
+            android:textColor="#ACABA7"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_custom_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:hint="/storage/emulated/0/DIYP.txt"
+            android:inputType="textUri"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80FFFFFF"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cb_backend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="启用后台对接（取消勾选则使用上面填写的节目地址）"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tv_remote_fill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_item"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="💡 提示：地址较长时可用手机扫码远程填写（点击查看二维码）"
+            android:textColor="#00D2FF"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#10131A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal" />
+
+        <EditText android:id="@+id/et_epg_url" style="@style/SettingInput" android:hint="EPG接口一线（支持 {ch}/{date} 占位符）" />
+        <EditText android:id="@+id/et_epg_url2" style="@style/SettingInput" android:hint="EPG接口二线（可选）" />
+        <EditText android:id="@+id/et_epg_url3" style="@style/SettingInput" android:hint="EPG接口三线（可选）" />
+        <EditText android:id="@+id/et_custom_url" style="@style/SettingInput" android:hint="自定义源地址（本地路径或网络地址）" />
+        <EditText android:id="@+id/et_splash" style="@style/SettingInput" android:hint="启动背景图地址" />
+        <EditText android:id="@+id/et_exit_img" style="@style/SettingInput" android:hint="退出图片地址" />
+        <EditText android:id="@+id/et_ua" style="@style/SettingInput" android:hint="UserAgent" />
+        <EditText android:id="@+id/et_password" style="@style/SettingInput" android:hint="设置密码（留空不启用，用于进入验证）" />
+        <EditText android:id="@+id/et_backend_url" style="@style/SettingInput" android:hint="后台地址（是否启用在 主菜单-接口设置 勾选，默认启用）" />
+        <EditText android:id="@+id/et_auth_code" style="@style/SettingInput" android:hint="授权码（留空为游客模式）" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout style="@style/SettingSpinWrap">
+                <TextView style="@style/SettingLabel" android:text="超时换源" />
+                <Spinner android:id="@+id/sp_timeout" style="@style/SettingSpinner" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SettingSpinWrap">
+                <TextView style="@style/SettingLabel" android:text="画面比例" />
+                <Spinner android:id="@+id/sp_aspect" style="@style/SettingSpinner" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout style="@style/SettingSpinWrap">
+                <Button android:id="@+id/btn_show_epg" style="@style/SettingSwitch" android:text="EPG功能" />
+                <Button android:id="@+id/btn_catchup" style="@style/SettingSwitch" android:text="回看列表" />
+                <Button android:id="@+id/btn_show_time" style="@style/SettingSwitch" android:text="显示时间" />
+                <Button android:id="@+id/btn_show_speed" style="@style/SettingSwitch" android:text="显示网速" />
+                <Button android:id="@+id/btn_show_info" style="@style/SettingSwitch" android:text="节目信息" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SettingSpinWrap">
+                <Button android:id="@+id/btn_hide_num" style="@style/SettingSwitch" android:text="隐藏序号" />
+                <Button android:id="@+id/btn_eye_care" style="@style/SettingSwitch" android:text="护眼模式" />
+                <Button android:id="@+id/btn_classic" style="@style/SettingSwitch" android:text="传统列表" />
+                <Button android:id="@+id/btn_cross_cat" style="@style/SettingSwitch" android:text="跨选分类" />
+                <Button android:id="@+id/btn_invert" style="@style/SettingSwitch" android:text="换台反转" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SettingSpinWrap">
+                <Button android:id="@+id/btn_remember_src" style="@style/SettingSwitch" android:text="记忆多源" />
+                <Button android:id="@+id/btn_boot" style="@style/SettingSwitch" android:text="开机自启" />
+                <Button android:id="@+id/btn_quick_exit" style="@style/SettingSwitch" android:text="快速退出" />
+                <Button android:id="@+id/btn_timeshift" style="@style/SettingSwitch" android:text="开启时移" />
+                <Button android:id="@+id/btn_exit_confirm" style="@style/SettingSwitch" android:text="退出确认" />
+                <Button android:id="@+id/btn_web_push" style="@style/SettingSwitch" android:text="Web传源" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btn_download_program"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="下载节目到本地" />
+
+            <Button
+                android:id="@+id/btn_clear_all"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="清除所有数据" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="保存" />
+    </LinearLayout>
+</ScrollView>

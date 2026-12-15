@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 时移预览组件背景（FongMi style_widget 同款：半透明深底圆角） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#B310151F" />
+    <corners android:radius="12dp" />
+</shape>

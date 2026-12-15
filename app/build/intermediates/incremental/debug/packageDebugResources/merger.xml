@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\src\main\res"><file name="color_diyp_text" path="F:\Android\xm\HomeFreeTV\app\src\main\res\color\color_diyp_text.xml" qualifiers="" type="color"/><file name="bg_info_bar" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_info_bar.xml" qualifiers="" type="drawable"/><file name="bg_item" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_item.xml" qualifiers="" type="drawable"/><file name="bg_logo_badge" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_logo_badge.xml" qualifiers="" type="drawable"/><file name="bg_num_badge" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_num_badge.xml" qualifiers="" type="drawable"/><file name="bg_oval" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_oval.xml" qualifiers="" type="drawable"/><file name="menu_item_bg" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\menu_item_bg.xml" qualifiers="" type="drawable"/><file name="shape_seek_preview" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\shape_seek_preview.xml" qualifiers="" type="drawable"/><file name="activity_player" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\activity_player.xml" qualifiers="" type="layout"/><file name="activity_settings" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\activity_settings.xml" qualifiers="" type="layout"/><file name="dialog_exit" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\dialog_exit.xml" qualifiers="" type="layout"/><file name="dialog_source" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\dialog_source.xml" qualifiers="" type="layout"/><file name="item_category" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\item_category.xml" qualifiers="" type="layout"/><file name="item_channel" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\item_channel.xml" qualifiers="" type="layout"/><file name="item_epg" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\item_epg.xml" qualifiers="" type="layout"/><file name="ic_launcher" path="F:\Android\xm\HomeFreeTV\app\src\main\res\mipmap\ic_launcher.png" qualifiers="" type="mipmap"/><file path="F:\Android\xm\HomeFreeTV\app\src\main\res\values\colors.xml" qualifiers=""><color name="bg_dark">#10131A</color><color name="accent">#33AAFF</color><color name="white">#FFFFFF</color></file><file path="F:\Android\xm\HomeFreeTV\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">家庭免费TV</string></file><file path="F:\Android\xm\HomeFreeTV\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.HomeTV" parent="Theme.AppCompat.NoActionBar">
+
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+    </style><style name="SettingInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">#80FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:inputType">textUri</item>
+    </style><style name="SettingSpinWrap">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style><style name="SettingLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#CCFFFFFF</item>
+        <item name="android:textSize">13sp</item>
+    </style><style name="SettingSpinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style><style name="SettingSwitch">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">13sp</item>
+    </style><style name="DiypMenuItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">22dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:textColor">#F2FFFFFF</item>
+        <item name="android:textSize">15sp</item>
+        
+        <item name="android:focusable">true</item>
+        <item name="android:background">@drawable/menu_item_bg</item>
+    </style><style name="MenuButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textColor">#ACABA7</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:background">#44000000</item>
+    </style></file><file name="network_security_config" path="F:\Android\xm\HomeFreeTV\app\src\main\res\xml\network_security_config.xml" qualifiers="" type="xml"/><file name="bg_dialog_card" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_dialog_card.xml" qualifiers="" type="drawable"/><file name="bg_qr_white" path="F:\Android\xm\HomeFreeTV\app\src\main\res\drawable\bg_qr_white.xml" qualifiers="" type="drawable"/><file name="dialog_update" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\dialog_update.xml" qualifiers="" type="layout"/><file name="dialog_downloading" path="F:\Android\xm\HomeFreeTV\app\src\main\res\layout\dialog_downloading.xml" qualifiers="" type="layout"/><file name="file_paths" path="F:\Android\xm\HomeFreeTV\app\src\main\res\xml\file_paths.xml" qualifiers="" type="xml"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="F:\Android\xm\HomeFreeTV\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>
