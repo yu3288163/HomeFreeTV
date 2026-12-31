@@ -587,6 +587,10 @@ class PlayerActivity : AppCompatActivity(), PlayerManager.Listener {
         view.findViewById<TextView>(R.id.tv_remote_fill).setOnClickListener {
             showCustomSourcePanel()
         }
+        // 浏览本地文件夹选择直播源文件（直接回填绝对路径，兼容现有 File 读取）
+        view.findViewById<TextView>(R.id.tv_browse_source).setOnClickListener {
+            showLocalFilePicker(etCustom)
+        }
         AlertDialog.Builder(this)
             .setTitle("接口设置")
             .setView(view)
@@ -610,6 +614,90 @@ class PlayerActivity : AppCompatActivity(), PlayerManager.Listener {
                 startActivity(Intent(this, SettingsActivity::class.java))
             }
             .show()
+    }
+
+    /**
+     * 浏览本地文件夹选择直播源文件。
+     * 自研文件浏览器而非系统选择器：电视盒子常无 DocumentsUI，且现有读取逻辑走 File(绝对路径)，
+     * 系统选择器返回的 content:// URI 不兼容。选中文件后直接把绝对路径回填到输入框。
+     */
+    private fun showLocalFilePicker(etCustom: EditText) {
+        // Android 11+ 遍历公共存储需「所有文件访问」权限，先判断并引导
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && !Environment.isExternalStorageManager()) {
+            AlertDialog.Builder(this)
+                .setTitle("需要文件访问权限")
+                .setMessage("浏览本地文件需要「所有文件访问」权限。请在接下来的设置页面开启本应用的权限，然后返回继续。")
+                .setPositiveButton("去开启") { _, _ ->
+                    try {
+                        val intent = Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION)
+                        intent.data = Uri.parse("package:$packageName")
+                        startActivity(intent)
+                    } catch (e: Exception) {
+                        try {
+                            startActivity(Intent(android.provider.Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION))
+                        } catch (_: Exception) {
+                            tvToast("无法打开设置，请手动授予文件访问权限")
+                        }
+                    }
+                }
+                .setNegativeButton("取消", null)
+                .show()
+            return
+        }
+        val root = Environment.getExternalStorageDirectory()
+        browseDir(root, etCustom)
+    }
+
+    /** 递归浏览目录：文件夹在前，仅列出源码文件与 txt/m3u 后缀 */
+    private fun browseDir(dir: File, etCustom: EditText) {
+        val all = try {
+            dir.listFiles() ?: emptyArray()
+        } catch (_: Exception) {
+            emptyArray()
+        }
+        val dirs = all.filter { it.isDirectory && !it.name.startsWith(".") }
+            .sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
+        val files = all.filter { f ->
+            f.isFile && (f.name.endsWith(".txt", true) || f.name.endsWith(".m3u", true) || f.name.endsWith(".m3u8", true))
+        }.sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
+
+        val entries = dirs + files
+        val labels = mutableListOf<String>()
+        if (dir.parentFile != null) labels.add("⬆ .. 返回上级")
+        labels.addAll(entries.map { if (it.isDirectory) "📁 ${it.name}" else "📄 ${it.name}" })
+        if (labels.isEmpty()) labels.add("（此文件夹为空）")
+
+        val dialog = AlertDialog.Builder(this)
+            .setTitle(dir.absolutePath)
+            .setItems(labels.toTypedArray()) { d, which ->
+                var idx = which
+                if (dir.parentFile != null) {
+                    if (idx == 0) {
+                        d.dismiss()
+                        dir.parentFile?.let { browseDir(it, etCustom) }
+                        return@setItems
+                    }
+                    idx -= 1
+                }
+                if (idx in entries.indices) {
+                    val picked = entries[idx]
+                    if (picked.isDirectory) {
+                        d.dismiss()
+                        browseDir(picked, etCustom)
+                    } else {
+                        etCustom.setText(picked.absolutePath)
+                        d.dismiss()
+                        tvToast("已选择：${picked.name}")
+                    }
+                }
+            }
+            .setNegativeButton("返回", null)
+            .setNeutralButton("选此目录") { _, _ ->
+                etCustom.setText(dir.absolutePath)
+                tvToast("已选择目录：${dir.absolutePath}")
+            }
+            .create()
+        dialog.show()
     }
 
     /** 本地源/通知所需权限 */
@@ -1710,6 +1798,12 @@ class PlayerActivity : AppCompatActivity(), PlayerManager.Listener {
         }
         val dlg = AlertDialog.Builder(this).setView(view).create()
         dlg.window?.setBackgroundDrawableResource(android.R.color.transparent)
+        // 默认焦点落在「退出」（否则 AlertDialog 会聚焦第一个控件「设置」，按确认会误入设置）
+        dlg.setOnShowListener {
+            view.findViewById<TextView>(R.id.btn_exit_ok).post {
+                view.findViewById<TextView>(R.id.btn_exit_ok).requestFocus()
+            }
+        }
         dlg.show()
         view.findViewById<TextView>(R.id.btn_exit_ok).setOnClickListener {
             dlg.dismiss(); finishAffinity()

@@ -3,7 +3,7 @@
     <color name="accent">#33AAFF</color>
     <color name="bg_dark">#10131A</color>
     <color name="white">#FFFFFF</color>
-    <string name="app_name">家庭免费TV</string>
+    <string name="app_name">青鱼TV</string>
     <style name="DiypMenuItem">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>

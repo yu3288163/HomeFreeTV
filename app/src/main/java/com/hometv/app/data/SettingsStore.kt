@@ -261,8 +261,8 @@ class SettingsStore(context: Context) {
     }
 
     companion object {
-        /** 默认后台地址（10.0.2.2 = 模拟器访问宿主机；9090 站点根目录即 mytv_admin），backendUrl 为空时生效 */
-        const val DEFAULT_BACKEND_URL = "http://10.0.2.2:9090/api.php"
+        /** 默认后台地址（青鱼TV 后台），backendUrl 为空时生效 */
+        const val DEFAULT_BACKEND_URL = "https://mtv.lsxxy6.de5.net/api.php"
         const val DEFAULT_UA = "okhttp/4.12.0"
 
         /** 默认 EPG 地址（51zmt DIYP 单频道接口；整包 cc.xml 已 302 跳转失效） */

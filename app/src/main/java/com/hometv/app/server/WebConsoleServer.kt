@@ -127,7 +127,7 @@ class WebConsoleServer(private val settings: SettingsStore, private val port: In
         return """<!DOCTYPE html>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>家庭免费TV · 本地云平台</title>
+<title>青鱼TV · 本地云平台</title>
 <style>
   * { box-sizing:border-box; margin:0; padding:0; }
   body { background:#0d1117; color:#e6edf3; font:15px/1.6 -apple-system,'Microsoft YaHei',sans-serif; }
@@ -158,7 +158,7 @@ class WebConsoleServer(private val settings: SettingsStore, private val port: In
 <div class='wrap'>
   <div class='head'>
     <div class='logo'>TV</div>
-    <h1>家庭免费TV · 本地云平台</h1>
+    <h1>青鱼TV · 本地云平台</h1>
   </div>
   <div class='addr-box'>手机与电视连同一 Wi-Fi · 控制台地址<br>$list</div>
   <form method='post' action='/save'>
